@@ -51,16 +51,15 @@ doc.Save("output.pdf");
 - **[API Reference](https://obviouspdf.com/api-reference.html)** — Complete class and method documentation
 - **[LLM Guide](https://github.com/alanfrans/ObviousPDF/blob/main/docs/LLM_GUIDE.md)** — Comprehensive guide for AI coding assistants (ChatGPT, Claude, etc.)
 - **[Full Documentation Site](https://obviouspdf.com)** — Examples, tutorials, and more
-- **[License Agreement](https://obviouspdf.com/license.html)** — Licensing terms and conditions
+- **[MIT License](LICENSE.md)** — Free and open-source MIT license terms
 
-## Licensing
+## License
 
-**Free** for individuals and organizations with fewer than 10 employees.
+ObviousPDF is now free and open source under the [MIT License](LICENSE.md).
 
-**$100/year** for organizations with 10+ employees (unlimited developers).
-Get your enterprise license at [enterprise.obviouspdf.com](https://enterprise.obviouspdf.com) or email [license@obviouspdf.com](mailto:license@obviouspdf.com) for inquiries.
+Earlier releases were offered under a paid dual-tier license. That model never really got traction, so ObviousPDF is now fully MIT-licensed so anyone can use it, change it, and ship it — commercially or not.
 
-See [LICENSE](https://obviouspdf.com/license.html) for full details.
+The source code lives at [github.com/alanfrans/ObviousPDF-Code](https://github.com/alanfrans/ObviousPDF-Code).
 
 ## Key Characteristics
 
@@ -87,7 +86,7 @@ See [LICENSE](https://obviouspdf.com/license.html) for full details.
 
 For issues, feature requests, or questions:
 - Visit **[obviouspdf.com](https://obviouspdf.com)** for documentation and examples
-- See [License Agreement](LICENSE.md) for warranty and liability information
+- See [LICENSE.md](LICENSE.md) for the MIT License
 
 ## Roadmap
 

@@ -5,6 +5,14 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **License** — License changed to MIT (copyright (c) 2024-2026 Alan Frans). The earlier paid dual-tier license is withdrawn.
+
+---
+
 ## [1.6.0] — 2026-10-26
 
 ### Added
