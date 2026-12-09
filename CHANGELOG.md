@@ -5,6 +5,27 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.6.0] — 2026-10-26
+
+### Added
+
+- **Watermark annotations** (ISO 32000 §12.5.6.22) — `/Subtype /Watermark` with a generated appearance stream, optional `/FixedPrint` dictionary, rotation, opacity, and stroke/fill rendering. Available from the C# API (`PdfPageBuilder.AddWatermarkAnnotation`), JSON (`watermarkAnnotation`), XML (`<WatermarkAnnotation>`), and CSV.
+
+### Fixed
+
+- **PDF/UA font embedding in one-line accessibility mode** — `EnableAccessibility()` (and JSON/XML/CSV `accessible: true` auto-tag) now renders standard 14 text, including the implicit Helvetica default, with the corresponding SIL OFL bundled font (Sora / CMU Serif / CMU Typewriter). The substitute is subset-embedded with a ToUnicode CMap so `PdfAccessibilityChecker` no longer reports Matterhorn 31-001 / ISO 14289-1 §7.21 failures. Non-accessible output is unchanged.
+
+---
+
+## [1.5.0] — 2026-07-22
+
+### Added
+
+- **Automatic pagination** — Enable continuous top-down Y coordinates on any page with automatic page creation at the bottom margin. JSON: `"pagination": { "topMargin": 72, "bottomMargin": 72 }`. XML: `<Pagination topMargin="72" bottomMargin="72" />` or inline `paginate="true"` on `<Page>`. CSV: `paginate=true topmargin=72 bottommargin=72` in `[PAGE n]` header. Works identically across all three input pipelines.
+- **Rich text support** — New `PdfRichTextRun` class and `PdfPageBuilder.AddRichText` / `AddTaggedRichText` methods. Mix fonts, sizes, colours, and decorations within a single line. JSON: `"richText"` element with `runs` array. XML: `<RichText>` with `<Run>` children. CSV: `richText` / `richTextRun` multi-row pattern. C library: `opdf_rich_text_run_t` + `opdf_page_add_rich_text()`. Python: `Page.add_rich_text()`.
+
+---
+
 ## [1.4.0] — 2026-07-15
 
 ### Added
